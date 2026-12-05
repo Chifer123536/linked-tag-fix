@@ -1,0 +1,6 @@
+{
+  "name": "linked-tag-fix-stub",
+  "publisher": "local",
+  "version": "0.0.0",
+  "engines": { "vscode": "^1.90.0" }
+}

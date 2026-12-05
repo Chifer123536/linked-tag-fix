@@ -1,0 +1,8 @@
+src/**
+out/test/**
+test-stub/**
+.vscode-test/**
+node_modules/**
+tsconfig.json
+.gitignore
+package-lock.json
